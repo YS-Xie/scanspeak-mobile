@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScanSpeak - 点读英文</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📸 Scan & Speak</h1>
+    <p>拍一张英文纸，点单词听发音</p>
+  </header>
+
+  <div class="controls">
+    <input type="file" id="imageInput" accept="image/*" capture="environment" />
+    <button id="cameraBtn">📷 拍照</button>
+  </div>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
